@@ -241,6 +241,18 @@ h2{font-family:var(--serif-kr);font-weight:700;font-size:clamp(30px,4vw,46px);li
 .visit-map img{width:100%;height:100%;object-fit:cover;filter:sepia(.25)}
 .pin{position:absolute;left:24px;bottom:24px;background:var(--cream);color:var(--brown-deep);font-family:var(--mono);font-size:13px;padding:.5em 1em;border-radius:20px;z-index:1}
 
+/* ── faq ── */
+.faq{padding-bottom:40px}
+.faq-list{max-width:860px}
+.faq-item:first-child{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-size:18px;font-weight:700;color:var(--brown-deep);position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:var(--display);font-size:26px;color:var(--cognac);transition:transform .25s}
+.faq-item[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq-item p{padding:0 40px 24px 0;color:var(--ink-soft)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
 /* ── owner ── */
 .owner{padding-top:40px}
 .owner-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:center}
