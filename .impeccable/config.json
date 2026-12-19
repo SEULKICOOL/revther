@@ -74,6 +74,24 @@
         ],
         "createdAt": "2026-12-19T05:49:36.338Z",
         "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "style.css"
+        ],
+        "createdAt": "2026-12-19T09:11:33.424Z",
+        "reason": "Claude: the only match is the 31-char hero label 'Leather Studio · Paju Book City', a short logo-style label, not body text"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T09:11:41.827Z",
+        "reason": "Claude: the only match is the 31-char hero label 'Leather Studio · Paju Book City', a short logo-style label, not body text"
       }
     ]
   }

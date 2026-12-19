@@ -7,7 +7,7 @@
 <meta name="description" content="파주 출판단지에 위치한 1인 가죽공방 레브더. 한 땀, 한 땀 정성스러운 핸드메이드 가죽 제품과 원데이·정규 클래스, 단체 출강, 주문제작.">
 <meta property="og:title" content="레브더 reve'ther — 파주 가죽공방">
 <meta property="og:description" content="한 땀, 한 땀 정성스러운 핸드메이드 가죽 제품과 원데이 클래스">
-<meta property="og:image" content="images/hero.jpg">
+<meta property="og:image" content="images/hero-2.jpg">
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,6 +32,7 @@
     <a href="#class">클래스</a>
     <a href="#custom">주문제작</a>
     <a href="#visit">오시는 길</a>
+    <a href="#owner">공방장</a>
   </nav>
   <a class="btn btn-sm" href="https://m.booking.naver.com/booking/6/bizes/1017580" target="_blank" rel="noopener">클래스 예약</a>
   <button class="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
@@ -40,33 +41,34 @@
 <main>
 
 <section class="hero">
+  <div class="hero-panels" aria-hidden="true">
+    <figure class="panel panel-1"><img src="images/hero-1.jpg" alt=""></figure>
+    <figure class="panel panel-2"><img src="images/hero-2.jpg" alt=""></figure>
+    <figure class="panel panel-3"><img src="images/hero-3.jpg" alt=""></figure>
+  </div>
   <div class="hero-copy">
-    <p class="kicker"><span>Paju Book City</span><span class="dot">✦</span><span>Handmade Leather</span></p>
-    <h1>한 땀,<br><em>한 땀.</em></h1>
-    <p class="lead">파주 출판단지의 작은 1인 가죽공방, 레브더입니다.<br>
-      이태리 베지터블 가죽을 손으로 재단하고 한 땀씩 꿰매어,<br>오래 쓸수록 당신을 닮아가는 물건을 만듭니다.</p>
+    <p class="hero-sub">Leather Studio · Paju Book City</p>
+    <h1 class="wordmark">reve.ther</h1>
+    <p class="lead">파주 출판단지의 작은 1인 가죽공방, 레브더입니다.</p>
     <div class="hero-cta">
-      <a class="btn" href="#class">원데이 클래스 보기</a>
+      <a class="btn btn-cream" href="#class">원데이 클래스 보기</a>
       <a class="link-arrow" href="https://smartstore.naver.com/revether" target="_blank" rel="noopener">스마트스토어 →</a>
     </div>
   </div>
-  <figure class="hero-img stitched">
-    <img src="images/hero.jpg" alt="원목 테이블 위의 브라운 카드지갑과 더블 스티치 키링">
-    <div class="stamp" aria-hidden="true">
-      <svg viewBox="0 0 200 200">
-        <defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
-        <text><textPath href="#circ">HANDMADE IN PAJU · ONE STITCH AT A TIME · </textPath></text>
-      </svg>
-      <span>r.</span>
-    </div>
-  </figure>
+  <div class="stamp" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+      <text><textPath href="#circ">HANDMADE IN PAJU · ONE STITCH AT A TIME · </textPath></text>
+    </svg>
+    <span>r.</span>
+  </div>
 </section>
 
 <div class="ribbon" aria-hidden="true">
   <div class="ribbon-clip">
   <div class="ribbon-track">
-    <span>Card Wallet</span><i>✦</i><span>AirPods Case</span><i>✦</i><span>Double Stitch Keyring</span><i>✦</i><span>Watch Strap</span><i>✦</i><span>Tote Bag</span><i>✦</i><span>Custom Order</span><i>✦</i>
-    <span>Card Wallet</span><i>✦</i><span>AirPods Case</span><i>✦</i><span>Double Stitch Keyring</span><i>✦</i><span>Watch Strap</span><i>✦</i><span>Tote Bag</span><i>✦</i><span>Custom Order</span><i>✦</i>
+    <span>Card Wallet</span><i>✦</i><span>AirPods Case</span><i>✦</i><span>Double Stitch Keyring</span><i>✦</i><span>Harris Tweed</span><i>✦</i><span>Pebble Wallet</span><i>✦</i><span>Custom Order</span><i>✦</i>
+    <span>Card Wallet</span><i>✦</i><span>AirPods Case</span><i>✦</i><span>Double Stitch Keyring</span><i>✦</i><span>Harris Tweed</span><i>✦</i><span>Pebble Wallet</span><i>✦</i><span>Custom Order</span><i>✦</i>
   </div>
   </div>
 </div>
@@ -75,8 +77,8 @@
   <div class="sec-label"><span>No. 01</span> About the Studio</div>
   <div class="about-grid">
     <figure class="about-img">
-      <img src="images/about.jpg" alt="가죽을 손바느질하는 모습">
-      <figcaption>— 새들 스티치, 두 개의 바늘로 한 땀씩.</figcaption>
+      <div class="about-frame"><img src="images/about-maker.jpg" alt="작업대에서 가죽에 각인을 찍는 모습"></div>
+      <figcaption>— 망치와 각인, 손으로 새기는 작은 표식.</figcaption>
     </figure>
     <div class="about-copy">
       <h2>시간이 지날수록<br>더 좋아지는 것들.</h2>
@@ -99,8 +101,8 @@
   </div>
   <div class="products">
     <article class="product">
-      <div class="ph"><img src="images/accordion.jpg" alt="클래식 아코디언 카드지갑 여러 색상" loading="lazy"></div>
-      <div class="meta"><span class="tag">7 colors</span><h3>클래식 아코디언 카드지갑</h3><p>여러 칸으로 펼쳐지는 수납, 단정한 버클 디테일.</p></div>
+      <div class="ph"><img src="images/tweed.jpg" alt="해리스 트위드 카드지갑" loading="lazy"></div>
+      <div class="meta"><span class="tag">Harris Tweed</span><h3>해리스 트위드 카드지갑</h3><p>빈티지한 트위드 원단에 가죽을 더했습니다.</p></div>
     </article>
     <article class="product">
       <div class="ph"><img src="images/pebble-airpods.jpg" alt="페블 에어팟 케이스" loading="lazy"></div>
@@ -115,20 +117,20 @@
       <div class="meta"><span class="tag">Gift</span><h3>더블 스티치 키링</h3><p>두 줄 스티치가 포인트인 작은 선물.</p></div>
     </article>
     <article class="product">
-      <div class="ph"><img src="images/card-oil.jpg" alt="오일 앤틱 페블 카드지갑" loading="lazy"></div>
-      <div class="meta"><span class="tag">Oil Antique</span><h3>페블 카드지갑</h3><p>오일을 머금은 앤틱 컬러, 쓸수록 깊어지는 색.</p></div>
+      <div class="ph"><img src="images/sunglasses-case.jpg" alt="네이비 가죽 선글라스 케이스" loading="lazy"></div>
+      <div class="meta"><span class="tag">Eyewear</span><h3>선글라스 케이스</h3><p>단단하게 감싸 주는 가죽 안경·선글라스 케이스.</p></div>
     </article>
     <article class="product">
-      <div class="ph"><img src="images/tote.jpg" alt="가죽 토트백" loading="lazy"></div>
-      <div class="meta"><span class="tag">Regular Class</span><h3>가죽 토트백</h3><p>정규 클래스에서 완성하는 나만의 가방.</p></div>
+      <div class="ph"><img src="images/pebble-black.jpg" alt="블랙 페블 아코디언 카드지갑에 카드를 넣는 모습" loading="lazy"></div>
+      <div class="meta"><span class="tag">9 colors</span><h3>페블 아코디언 카드지갑</h3><p>둥근 조약돌 실루엣, 여러 칸으로 펼쳐지는 수납.</p></div>
     </article>
     <article class="product">
-      <div class="ph"><img src="images/strap.jpg" alt="별장식 워치 스트랩" loading="lazy"></div>
-      <div class="meta"><span class="tag">Watch</span><h3>별장식 워치 스트랩</h3><p>손목 위의 작은 별 하나.</p></div>
+      <div class="ph"><img src="images/red-card.jpg" alt="레드 페블 심플 카드지갑" loading="lazy"></div>
+      <div class="meta"><span class="tag">Pebble</span><h3>페블 심플 카드지갑</h3><p>부드러운 곡선의 플랩, 가볍게 들고 다니는 카드지갑.</p></div>
     </article>
     <article class="product">
-      <div class="ph"><img src="images/halfwallet.jpg" alt="가죽 반지갑" loading="lazy"></div>
-      <div class="meta"><span class="tag">Wallet</span><h3>반지갑</h3><p>오래 함께할 기본에 충실한 반지갑.</p></div>
+      <div class="ph"><img src="images/passport-airpods.jpg" alt="그린·브라운 여권 케이스와 에어팟 케이스" loading="lazy"></div>
+      <div class="meta"><span class="tag">Travel</span><h3>여권 케이스</h3><p>여권과 탑승권을 한곳에, 여행길을 함께하는 가죽.</p></div>
     </article>
   </div>
   <div class="center"><a class="btn btn-ghost" href="https://smartstore.naver.com/revether" target="_blank" rel="noopener">스마트스토어에서 전체 보기</a></div>
@@ -141,42 +143,34 @@
     <p>재단부터 바느질, 엣지 마감까지 — 내 손으로 완성하는 가죽 소품.<br>초보자도 차근차근 따라올 수 있도록 맞춤으로 알려드립니다.</p>
   </div>
   <div class="class-grid">
-    <div class="ticket">
-      <div class="ticket-top"><span class="t-no">Ticket 01</span><span class="t-time">One-day</span></div>
-      <h3>원데이 클래스</h3>
-      <p>하루, 몇 시간이면 완성. 커플·친구·가족과 함께하기 좋아요.</p>
-      <ul class="menu-list">
-        <li><span>심플 카드지갑</span><i></i></li>
-        <li><span>클래식 명함카드지갑</span><i></i></li>
-        <li><span>클래식 아코디언 카드지갑</span><i></i></li>
-        <li><span>에어팟 케이스 (4세대 · 프로2)</span><i></i></li>
-        <li><span>더블 스티치 키링</span><i></i></li>
-        <li><span>별장식 워치 스트랩</span><i></i></li>
-      </ul>
-      <a class="btn btn-cream" href="https://m.booking.naver.com/booking/6/bizes/1017580" target="_blank" rel="noopener">네이버 예약하기</a>
-    </div>
-    <div class="ticket">
-      <div class="ticket-top"><span class="t-no">Ticket 02</span><span class="t-time">Regular</span></div>
-      <h3>정규 클래스</h3>
-      <p>기초 도구 사용법부터 패턴, 가방까지. 한 단계씩 깊어지는 커리큘럼으로 나만의 작품을 만듭니다.</p>
-      <ul class="menu-list">
-        <li><span>도구 사용법 · 재단 · 바느질 기초</span><i></i></li>
-        <li><span>패턴 이해와 소품 제작</span><i></i></li>
-        <li><span>가방 · 토트백 완성</span><i></i></li>
-      </ul>
-      <a class="btn btn-cream" href="http://talk.naver.com/w430pw" target="_blank" rel="noopener">톡톡으로 상담하기</a>
-    </div>
-    <div class="ticket">
-      <div class="ticket-top"><span class="t-no">Ticket 03</span><span class="t-time">Group</span></div>
-      <h3>단체 · 출강</h3>
-      <p>학교, 기업 워크숍, 복지관까지 — 재료와 도구를 챙겨 직접 찾아갑니다.</p>
-      <ul class="chips">
-        <li>초·중학교 수업</li><li>학부모 연수</li><li>교직원 연수</li><li>기업 워크숍</li><li>부서 단합</li><li>복지관 프로그램</li>
-      </ul>
-      <p class="small">LG디스플레이 · 파주·일산 지역 초중학교 · 안양 복지관 등 출강</p>
-      <a class="btn btn-cream" href="tel:050713237616">출강 문의 0507-1323-7616</a>
-    </div>
+    <article class="course">
+      <figure class="course-img arch-up"><img src="images/oneday-stitch.jpg" alt="원데이 클래스에서 스티칭 포니에 가죽을 물리고 바느질하는 모습" loading="lazy"></figure>
+      <div class="course-body">
+        <h3><span class="num">01</span>원데이 클래스</h3>
+        <p>몇 시간이면 내 손으로 완성. 커플·친구·가족과 함께하기 좋아요.</p>
+        <p class="items">카드지갑 · 명함지갑 · 에어팟 케이스 · 키링 · 워치 스트랩</p>
+        <a class="course-link" href="https://m.booking.naver.com/booking/6/bizes/1017580" target="_blank" rel="noopener">네이버 예약하기 →</a>
+      </div>
+    </article>
+    <article class="course">
+      <figure class="course-img arch-oval"><img src="images/regular-tote.jpg" style="object-position:45% 50%" alt="정규 클래스에서 가죽 토트백에 목타로 바느질 구멍을 내는 모습" loading="lazy"></figure>
+      <div class="course-body">
+        <h3><span class="num">02</span>정규 클래스</h3>
+        <p>도구 사용법과 재단, 바느질 기초부터 패턴과 가방까지. 한 단계씩 깊어지는 커리큘럼으로 나만의 작품을 만듭니다.</p>
+        <a class="course-link" href="http://talk.naver.com/w430pw" target="_blank" rel="noopener">톡톡으로 상담하기 →</a>
+      </div>
+    </article>
+    <article class="course">
+      <figure class="course-img arch-down"><img src="images/group-lecture.jpg" style="object-position:18% 50%" alt="출강 수업에서 강의하는 레브더 공방장과 수강생들" loading="lazy"></figure>
+      <div class="course-body">
+        <h3><span class="num">03</span>단체 · 출강</h3>
+        <p>학교 수업, 학부모·교직원 연수, 기업 워크숍, 복지관 프로그램까지. 재료와 도구를 챙겨 직접 찾아갑니다.</p>
+        <p class="items">LG디스플레이 · 파주·일산 초중학교 · 안양 복지관 등</p>
+        <a class="course-link" href="tel:050713237616">출강 문의 0507-1323-7616 →</a>
+      </div>
+    </article>
   </div>
+
   <div class="review-strip">
     <div class="score"><strong>5.0</strong><span>★★★★★</span><small>네이버 방문자 리뷰 29건</small></div>
     <ul class="keywords">
@@ -198,9 +192,9 @@
   </div>
   <div class="custom-grid">
     <article class="story">
-      <figure class="polaroid r-l"><img src="images/bible.jpg" alt="가죽 하드커버로 리폼한 성경책" loading="lazy"><figcaption>Bible Reform</figcaption></figure>
-      <h3>성경책 리폼</h3>
-      <p>이태리 베지터블 가죽 ‘푸에블로’ 카키로 단단한 하드커버를 입히고, 같은 색 책갈피 두 줄을 달았습니다.</p>
+      <figure class="polaroid r-l"><img src="images/custom-bag.jpg" alt="주문제작한 다크 브라운 가죽 토트백" loading="lazy"><figcaption>Made to Order</figcaption></figure>
+      <h3>맞춤 가죽 가방</h3>
+      <p>원하는 크기와 수납, 가죽 색을 함께 정해 하나씩 재단하고 손바느질로 완성하는 주문제작 가방입니다.</p>
     </article>
     <article class="story">
       <figure class="polaroid r-r"><img src="images/drama.jpg" alt="드라마 속 레브더 가죽 소품" loading="lazy"><figcaption>On Screen</figcaption></figure>
@@ -208,7 +202,7 @@
       <p>소품팀 의뢰로 제작한 컬러 가죽 파일철과 향수 디스커버리 케이스가 드라마 &lt;유부녀 킬러&gt;에 등장했어요.</p>
     </article>
     <article class="story">
-      <figure class="polaroid r-l"><img src="images/pkg.jpg" alt="레브더 선물 패키지" loading="lazy"><figcaption>Gift Package</figcaption></figure>
+      <figure class="polaroid r-l"><img src="images/gift-boxes.jpg" alt="가죽 끈으로 묶은 레브더 선물 패키지 상자들" loading="lazy"><figcaption>Gift Package</figcaption></figure>
       <h3>선물 · 단체 주문</h3>
       <p>기념일 선물, 기업 답례품, 단체 굿즈까지. 레브더 패키지에 정성껏 담아 보내드립니다.</p>
     </article>
@@ -219,13 +213,13 @@
   <div class="sec-label"><span>No. 05</span> From the Workbench</div>
   <div class="gal">
     <img src="images/keyring-plaid.jpg" alt="체크 패브릭 위 키링들" loading="lazy">
-    <img src="images/studio1.jpg" alt="원목 테이블 위 가죽 소품" loading="lazy">
+    <img src="images/studio1.jpg" alt="원목 테이블 위 트위드 카드지갑" loading="lazy">
     <img src="images/red-card.jpg" alt="레드 카드지갑" loading="lazy">
-    <img src="images/tool.jpg" alt="재단된 가죽 조각들" loading="lazy">
-    <img src="images/white-airpods.jpg" alt="화이트 에어팟 케이스" loading="lazy">
+    <img src="images/accordion.jpg" alt="여러 색상의 클래식 아코디언 카드지갑" loading="lazy">
+    <img src="images/white-airpods.jpg" alt="화이트 카드지갑" loading="lazy">
     <img src="images/keyrings-row.jpg" alt="나란히 놓인 키링" loading="lazy">
     <img src="images/black-card.jpg" alt="블랙 카드지갑" loading="lazy">
-    <img src="images/studio3.jpg" alt="화이트 카드지갑" loading="lazy">
+    <img src="images/card-oil.jpg" alt="오일 앤틱 페블 카드지갑" loading="lazy">
   </div>
   <p class="center gal-links">
     <a href="https://www.instagram.com/reve.ther" target="_blank" rel="noopener">Instagram @reve.ther</a>
@@ -257,6 +251,20 @@
   </div>
 </section>
 
+
+<section class="owner section" id="owner">
+  <div class="owner-grid">
+    <figure class="owner-img"><img src="images/owner.jpg" alt="공방 작업대에서 가죽을 다루는 레브더 공방장" loading="lazy"></figure>
+    <div class="owner-copy">
+      <div class="sec-label"><span>No. 07</span> The Maker</div>
+      <h2>안녕하세요,<br>레브더 공방장입니다.</h2>
+      <p>파주 출판단지의 작은 작업실에서 가죽을 고르고, 재단하고, 한 땀씩 바느질합니다. 판매하는 제품도, 클래스에서 쓰는 재료도 모두 이 작업대 위에서 직접 준비합니다.</p>
+      <p>처음 바늘을 잡는 분도 끝까지 완성할 수 있도록 곁에서 천천히 알려드려요. 학교와 기업으로 찾아가는 수업, 드라마 소품 제작까지 — 가죽으로 할 수 있는 이야기라면 무엇이든 편하게 말 걸어주세요.</p>
+      <p class="sign">reve.ther</p>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer class="foot">
@@ -277,7 +285,7 @@
   document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
   addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>20),{passive:true});
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.section, .product, .ticket, .story').forEach(el=>{el.classList.add('rv');io.observe(el)});
+  document.querySelectorAll('.section, .product, .course, .story').forEach(el=>{el.classList.add('rv');io.observe(el)});
 </script>
 </body>
 </html>
