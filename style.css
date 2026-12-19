@@ -160,7 +160,19 @@ h2{font-family:var(--serif-kr);font-weight:700;font-size:clamp(30px,4vw,46px);li
 .tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--cognac)}
 .meta h3{font-size:19px;margin:.2em 0 .25em;color:var(--brown-deep)}
 .meta p{font-size:14.5px;color:var(--ink-soft);line-height:1.6}
-.collection .center{margin-top:56px}
+.h-en{font-family:var(--display);font-weight:800;letter-spacing:-.025em}
+.collection .sec-head{max-width:1000px}
+a.product{display:block;text-decoration:none;color:inherit}
+.to-store{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--brown);border-bottom:1px solid transparent;transition:border-color .25s}
+a.product:hover .to-store{border-color:var(--brown)}
+.store-cta{margin-top:88px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:32px 40px;border-radius:6px;background:#3c2011;color:var(--cream);text-decoration:none;transition:background .25s}
+.store-cta:hover{background:var(--brown)}
+.store-cta-text{display:flex;flex-direction:column;gap:4px}
+.store-cta small{font-family:var(--mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#e2b98f}
+.store-cta strong{font-size:22px}
+.store-cta em{font-style:normal;font-size:15px;color:rgba(246,237,220,.8)}
+.store-cta-btn{flex-shrink:0;background:var(--cream);color:var(--brown-deep);font-weight:700;padding:.9em 1.6em;border-radius:var(--r)}
 
 /* ── class (dark leather) ── */
 .section.dark{
