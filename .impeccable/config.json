@@ -1,0 +1,80 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T05:24:57.689Z",
+        "reason": "Claude: the flagged element is the circular 'r.' seal badge overlapping the hero photo, a decorative stamp, not a nested card container"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T05:49:35.961Z",
+        "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      },
+      {
+        "rule": "wide-tracking",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T05:49:36.023Z",
+        "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T05:49:36.077Z",
+        "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T05:49:36.143Z",
+        "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T05:49:36.195Z",
+        "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "style.css"
+        ],
+        "createdAt": "2026-12-19T05:49:36.258Z",
+        "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "fraunces",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T05:49:36.338Z",
+        "reason": "User asked to fix only the other 3 findings after being told these are intentional vintage-concept elements (ribbon, ticket labels, stamp text, cream paper, Fraunces logo face)"
+      }
+    ]
+  }
+}
