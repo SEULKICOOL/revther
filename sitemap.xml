@@ -1,9 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.revether.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.revether.com/images/og-image.jpg</image:loc>
+      <image:title>레브더 reve'ther 가죽공방</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/hero-2.jpg</image:loc>
+      <image:title>레브더 컬러 카드지갑</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/hero-1.jpg</image:loc>
+      <image:title>해리스 트위드 카드지갑</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/hero-3.jpg</image:loc>
+      <image:title>레브더 핸드메이드 가죽 지갑</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/about-maker.jpg</image:loc>
+      <image:title>작업대에서 가죽에 각인을 찍는 공방장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/oneday-stitch.jpg</image:loc>
+      <image:title>가죽공예 원데이 클래스 바느질 체험</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/regular-tote.jpg</image:loc>
+      <image:title>정규 클래스 가죽 토트백 제작</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/group-lecture.jpg</image:loc>
+      <image:title>가죽공예 단체 출강 수업</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/tweed.jpg</image:loc>
+      <image:title>해리스 트위드 카드지갑</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/pebble-airpods.jpg</image:loc>
+      <image:title>페블 에어팟 케이스</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/sunglasses-case.jpg</image:loc>
+      <image:title>가죽 선글라스 케이스</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/passport-airpods.jpg</image:loc>
+      <image:title>가죽 여권 케이스</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/custom-bag.jpg</image:loc>
+      <image:title>주문제작 가죽 토트백</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.revether.com/images/owner.jpg</image:loc>
+      <image:title>레브더 공방장</image:title>
+    </image:image>
   </url>
 </urlset>

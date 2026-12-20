@@ -142,6 +142,8 @@ h2{font-family:var(--serif-kr);font-weight:700;font-size:clamp(30px,4vw,46px);li
 .about-img figcaption{font-family:var(--mono);font-size:13px;color:var(--ink-soft);margin-top:36px;padding-left:4px}
 .about-copy p{margin-bottom:1.1em;color:var(--ink-soft)}
 .about-copy p b{color:var(--brown)}
+.usecase{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.4rem}
+.usecase li{font-size:14px;padding:.35em 1em;border:1px solid var(--line);border-radius:20px;color:var(--brown-deep);background:rgba(246,237,220,.6)}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2.4rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .facts li{padding:1.3rem .5rem;text-align:center}
 .facts li+li{border-left:1px solid var(--line)}
