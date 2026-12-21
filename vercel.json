@@ -4,7 +4,7 @@
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "revether.com" }],
       "destination": "https://www.revether.com/$1",
-      "permanent": true
+      "statusCode": 301
     }
   ]
 }
